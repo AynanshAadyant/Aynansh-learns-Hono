@@ -1,21 +1,14 @@
-```txt
-npm install
-npm run dev
-```
+# Hono Tutorial
 
-```txt
-npm run deploy
-```
+Learning Hono out of curiosity. Diving deeper into the Javascript Development ecosystem. After many projects in express, time to experiment with oother frameworks and Hono being the fastest out there. Also to start using cloudflare workers to deploy my projects, it is necessary to learn HONO.
 
-Bindings are declared in `cloudflare.config.ts`. To generate the `Env` type from it, run:
+# Commands
 
-```txt
-npm run typecheck
-```
+## Starting a Hono Project :
+pnpm : pnpm create hono@latest < name of the project >
 
-Then pass `Env` as the generic when instantiating `Hono`:
+## Installing dependencies :
+pnpm i < dependency >
 
-```ts
-// src/index.ts
-const app = new Hono<{ Bindings: Env }>()
-```
+## Starting Application
+pnpm run
